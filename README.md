@@ -33,4 +33,10 @@ Our expertise spans **WordPress, WooCommerce, Laravel, Shopify, WebFlow**, and m
 - ★WebFlow Development  
 - ★UI/UX & Web Design  
 - ★Frontend & Backend Development  
-- ★API Integration  
+- ★API Integration
+
+## 📫 Let’s Connect
+
+💼 **Upwork:** Top Rated Plus Agency  
+📧 **Email:** testtechgiant@gmail.com  
+⭐ We are committed to clean code, high performance, and long-term client satisfaction.
