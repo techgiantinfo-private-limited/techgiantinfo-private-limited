@@ -126,7 +126,6 @@
 <ul>
   <li>HTML, CSS, Bootstrap, JavaScript & jQuery</li>
   <li>PHP & MySQL Development</li>
-  <li>Laravel Development</li>
   <li>Frontend & Backend Development</li>
   <li>Webflow Development</li>
   <li>Custom Web Applications</li>
