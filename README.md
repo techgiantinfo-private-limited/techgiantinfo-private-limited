@@ -163,6 +163,6 @@
   <strong>Building Smarter Businesses Through AI, Automation & Technology.</strong>
 </p>
 
-<p align="center">
+<p align="left">
   Thank you for visiting TechGiantInfo Private Limited!
 </p>
