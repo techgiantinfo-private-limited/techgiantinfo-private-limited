@@ -231,6 +231,7 @@ Whether it involves automating a business workflow, integrating AI into an exist
 ## Explore Our Services
 
 - [Official Company Website](https://techgiantinfo.com/)
+- [AI Automation & Microsoft Power Platform Services](https://techgiantinfo.com/ai-automation/)
 - [Web Development Services](https://techgiantinfo.com/web-development/)
 
 ---
